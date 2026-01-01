@@ -1,0 +1,22 @@
+/* Simple responsive portfolio styles */
+:root{--accent:#2563eb;--bg:#f7f7fb;--text:#222}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--text);background:var(--bg)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.05)}
+.nav .brand{font-weight:700}
+.nav-links a{margin-left:1rem;text-decoration:none;color:var(--text)}
+.hero{padding:4rem 2rem;text-align:center;background:linear-gradient(90deg,#fff,#f3f8ff)}
+.hero h1{margin:0 0 .5rem;font-size:2rem}
+.btn{display:inline-block;padding:.6rem 1rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+.main{padding:2rem}
+.projects{padding:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.04);text-align:center}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.contact{padding:2rem;background:#fff;margin:1rem 2rem;border-radius:8px}
+.contact label{display:block;margin-bottom:.75rem}
+.contact input,.contact textarea{width:100%;padding:.6rem;border:1px solid #ddd;border-radius:6px}
+.notice{padding:.6rem;border-radius:6px;margin-bottom:1rem}
+.notice.success{background:#ecfdf5;border:1px solid #d1fae5;color:#065f46}
+.site-footer{text-align:center;padding:1rem;color:#666}
+@media (min-width:700px){.hero h1{font-size:2.6rem}}
